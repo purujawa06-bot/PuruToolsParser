@@ -3,7 +3,8 @@ name: Extract source ZIP
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    paths:
+      - "PuruToolsParser.zip"
 
 permissions:
   contents: write
