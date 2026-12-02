@@ -33,7 +33,7 @@ jobs:
           SOURCE_DIR="$(dirname "$GO_MOD")"
           rsync -a --exclude='.git' --exclude='README.md' --exclude='go.mod' "$SOURCE_DIR/" ./
           go mod edit -module=github.com/purujawa06-bot/PuruToolsParser
-          find . -type f -name '*.go' -not -path './.git/*' -print0 | xargs -0 sed -i 's#github.com/[^" ]*/PuruToolsParser#github.com/purujawa06-bot/PuruToolsParser#g'
+          find . -type f -name '*.go' -not -path './.git/*' -print0 | xargs -0 sed -i -e 's#github.com/puru/purutoolsparser#github.com/purujawa06-bot/PuruToolsParser#g' -e 's#github.com/[^" ]*/PuruToolsParser#github.com/purujawa06-bot/PuruToolsParser#g'
           rm -f PuruToolsParser.zip
 
       - name: Verify source
