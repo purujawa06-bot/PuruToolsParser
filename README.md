@@ -75,3 +75,6 @@ GitHub Actions runs tests and `go vet` on Go 1.22, 1.23, and 1.24 for pushes and
 ## License
 
 No license file is included yet. Add a `LICENSE` file before distributing this package under an open-source license.
+
+
+> Source archive has been extracted and verified by GitHub Actions.
